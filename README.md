@@ -2,15 +2,19 @@
 
 A static portfolio built with Next.js, TypeScript, and Tailwind CSS, and deployed to GitHub Pages whenever changes are pushed to `main`.
 
-## Featured project
+## Experience
 
-HLLC (How to Live and Learn) is a 2026 activity platform for incoming first-year students at Mae Fah Luang University. Rat joined the team as a Full Stack Developer from May to July 2026. This was his first developer work experience.
+HLLC (How to Live and Learn on Campus 2026) is an activity platform for incoming first-year students at Mae Fah Luang University. Rat joined the team as a Full Stack Developer from May to July 2026. This was his first developer experience.
 
 - Admin Console: built the shared backend and contributed to selected frontend features.
 - Student Web: built the student-facing frontend end to end.
 - Stack: Next.js and TypeScript, Go with Fiber, and MongoDB.
 
 The project belongs to a private organization, so its source code is not included or linked here. Screenshots are stored in `public/image/hllc`.
+
+## Practice
+
+[Docker Basics Practice](https://github.com/Meawdam/Docker) packages a small Node.js server with Docker Compose and runs a separate MySQL service for multi-container practice.
 
 ## Getting started
 
