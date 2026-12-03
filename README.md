@@ -1,35 +1,45 @@
-# Portfolio
+# Rat Lungmas (Sun) — Portfolio
 
-เว็บไซต์ portfolio แบบ static สร้างด้วย Next.js พร้อม deploy ไป GitHub Pages อัตโนมัติเมื่อ push ไปยัง branch `main`
+A static portfolio built with Next.js, TypeScript, and Tailwind CSS, and deployed to GitHub Pages whenever changes are pushed to `main`.
 
-## เริ่มต้นใช้งาน
+## Featured project
 
-ต้องติดตั้ง Node.js 20.9 ขึ้นไป จากนั้นรัน:
+HLLC (How to Live and Learn) is a 2026 activity platform for incoming first-year students at Mae Fah Luang University. Rat joined the team as a Full Stack Developer from May to July 2026. This was his first developer work experience.
+
+- Admin Console: built the shared backend and contributed to selected frontend features.
+- Student Web: built the student-facing frontend end to end.
+- Stack: Next.js and TypeScript, Go with Fiber, and MongoDB.
+
+The project belongs to a private organization, so its source code is not included or linked here. Screenshots are stored in `public/image/hllc`.
+
+## Getting started
+
+Requires Node.js 20.9 or later.
 
 ```bash
 npm install
 npm run dev
 ```
 
-เปิด [http://localhost:3000](http://localhost:3000) เพื่อดูเว็บไซต์ระหว่างพัฒนา
+Open [http://localhost:3000](http://localhost:3000) to preview the site.
 
-## ปรับข้อมูล portfolio
+## Personalize the portfolio
 
-แก้ชื่อ คำแนะนำตัว ทักษะ รายละเอียดผลงาน และอีเมลใน `src/app/page.tsx` รวมถึงชื่อเว็บไซต์และคำอธิบายใน `src/app/layout.tsx` ก่อนเผยแพร่
+Update page content, project details, contact links, skills, and image captions in `src/app/page.tsx`. Tailwind utilities handle component styling; `src/app/globals.css` contains the Tailwind import and theme animation tokens. HLLC project images are stored in `public/image/hllc`. Update the page title and description in `src/app/layout.tsx`.
 
-## ตรวจสอบและ build
+## Lint and build
 
 ```bash
 npm run lint
 npm run build
 ```
 
-ไฟล์ static ที่พร้อมเผยแพร่จะอยู่ในโฟลเดอร์ `out`
+The static site is generated in the `out` directory.
 
-## Deploy ไป GitHub Pages
+## Deploy to GitHub Pages
 
-1. Push repository ขึ้น GitHub โดยใช้ branch `main`
-2. เปิด **Settings → Pages** แล้วตั้ง **Build and deployment → Source** เป็น **GitHub Actions**
-3. ทุกครั้งที่ push ไป `main` workflow จะ build และ deploy เว็บไซต์ให้อัตโนมัติ
+1. Push the repository to GitHub on the `main` branch.
+2. In **Settings → Pages**, set **Build and deployment → Source** to **GitHub Actions**.
+3. The workflow builds and deploys the site on every push to `main`.
 
-ถ้าชื่อ repository เป็น `username.github.io` เว็บไซต์จะเผยแพร่ที่โดเมนหลักนั้น ถ้าเป็น repository ทั่วไป URL จะอยู่ที่ `username.github.io/repository-name`
+For a `username.github.io` repository, the site is published at the root domain. Other repositories are published at `username.github.io/repository-name`.
